@@ -1,0 +1,10 @@
+{
+  "name": "first-pass-approval",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fire sprinkler design walkthrough: standard selection, rejection prevention, submittal package, turnaround and pricing.",
+  "scripts": {
+    "dev": "node init && npx --yes serve . -l 3000",
+    "start": "node init && npx --yes serve . -l 3000"
+  }
+}
